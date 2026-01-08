@@ -1,0 +1,13 @@
+﻿  main.cpp
+D:\SFU\Lesson_4\CompGraphics\indiv3\main.cpp(413,79): warning C4312: приведение типов: преобразование из "int" в "void *" большего размера
+D:\SFU\Lesson_4\CompGraphics\indiv3\main.cpp(502,21): warning C4834: отмена возвращаемого значения функции с атрибутом "nodiscard"
+  mesh.cpp
+  objects.cpp
+  obj_loader.cpp
+  projectile.cpp
+  shader.cpp
+  texture.cpp
+  Создание кода...
+  indiv3.vcxproj -> D:\SFU\Lesson_4\CompGraphics\indiv3\x64\Debug\indiv3.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
